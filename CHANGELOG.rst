@@ -1,6 +1,12 @@
 Changelog
 =========
 
+development
+-----------
+
+- [Update] Upgrade ska-sdp-config to ``1.7.0``
+  (`MR137 <https://gitlab.com/ska-telescope/sdp/ska-sdp-global-sky-model/-/merge_requests/137>`__)
+
 0.6.1
 -----
 
