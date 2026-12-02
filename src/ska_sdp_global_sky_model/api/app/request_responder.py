@@ -63,9 +63,13 @@ from ska_sdp_global_sky_model.utilities.query_helpers import QueryBuilder
 logger = logging.getLogger(__name__)
 
 
-# pylint: disable-next=too-few-public-methods,invalid-name
 class q3c_radial_query(GenericFunction):
     """SQLAlchemy function for q3c_radial_query(hpx, center, radius) -> BOOLEAN"""
+
+    # pylint: disable=abstract-method
+    # pylint: disable=invalid-name
+    # pylint: disable=too-few-public-methods
+    # pylint: disable=too-many-ancestors
 
     type = Boolean()
     inherit_cache = True
