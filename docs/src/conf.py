@@ -9,8 +9,8 @@
 project = "SDP Global Sky Model"
 copyright = "2019-2025 SKA SDP Developers"
 author = "SKA SDP Developers"
-version = "0.6.2"
-release = "0.6.2"
+version = "0.6.3"
+release = "0.6.3"
 
 # -- General configuration ---------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#general-configuration

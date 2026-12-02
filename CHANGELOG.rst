@@ -1,6 +1,12 @@
 Changelog
 =========
 
+0.6.3
+-----
+
+- [Update] Upgrade base images to 1.1.6
+  (`MR139 <https://gitlab.com/ska-telescope/sdp/ska-sdp-global-sky-model/-/merge_requests/139>`__)
+
 0.6.2
 -----
 
